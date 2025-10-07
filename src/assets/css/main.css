@@ -1441,6 +1441,8 @@ textarea.error-border{
     background-repeat: no-repeat;
     padding: 4em 2em 4em 2em;
     border-radius: var(--global-border-radius);
+    display: flex;
+    justify-content: center;
     position: relative;
     overflow: hidden;
     z-index: 1;
